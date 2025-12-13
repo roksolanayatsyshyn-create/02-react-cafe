@@ -13,5 +13,5 @@ function CafeInfo() {
   )
 }
 
-export default CafeInfo
+export default CafeInfo;
 
